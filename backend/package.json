@@ -1,0 +1,21 @@
+{
+  "name": "photo-sharing-final-backend",
+  "version": "1.0.0",
+  "description": "Photo Sharing Final Project",
+  "license": "ISC",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node db/dbLoad.js"
+  },
+  "dependencies": {
+    "argon2": "^0.45.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.12.3",
+    "multer": "^2.5.0"
+  }
+}
